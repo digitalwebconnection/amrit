@@ -31,8 +31,8 @@ export const Contact: React.FC = () => {
       <Offices />
 
       {/* Section 2: Get In Touch Form + Branded Ecosystem Graphic */}
-      <section className="py-16 bg-linear-to-b from-blue-50/40 via-slate-50/70 to-white">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <section className="py-16 bg-blue-50/70">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           <motion.div
             initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -49,12 +49,12 @@ export const Contact: React.FC = () => {
             viewport={{ once: true, amount: 0.25 }}
             whileHover={shouldReduceMotion ? undefined : { y: -4 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5"
+            className="lg:col-span-5 -mt-43"
           >
-            <div className="rounded-2xl overflow-hidden shadow-[0_18px_40px_-10px_rgba(32,58,150,0.22)] border border-slate-200 bg-white group">
+            <div className="overflow-hidden bg-white shadow-sm group">
               <img
-                src="/generated/product-sets/amrit_partner_banner.webp"
-                alt="Amrit Electricals Solar Ecosystem"
+                src="/generated/product-sets/amrit_contact_ecosystem.webp"
+                alt="Amrit Electricals Solar Ecosystem - Adani Solar, Polycab & Secure"
                 loading="lazy"
                 width={1200}
                 height={900}

@@ -76,13 +76,10 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
   };
 
   return (
-    <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8">
-      <h2 className="text-2xl font-extrabold text-slate-900 mb-2">
+    <div className="bg-white rounded-sm shadow-lg shadow-black border border-slate-300 p-6 sm:p-9">
+      <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-6">
         {title}
       </h2>
-      <p className="text-xs sm:text-sm text-slate-500 mb-6">
-        Share your required product, city, and quantity for a fast wholesale quotation.
-      </p>
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <input
@@ -96,79 +93,121 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
           className="hidden"
         />
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input
-            type="text"
-            required
-            value={formData.name}
-            onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-            placeholder="Full Name / Company *"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          />
-          <input
-            type="email"
-            required
-            value={formData.email}
-            onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            placeholder="Email Address *"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          />
+          <div>
+            <label htmlFor="enquiry-name" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Your Name
+            </label>
+            <input
+              id="enquiry-name"
+              type="text"
+              required
+              value={formData.name}
+              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+              placeholder="Enter Name"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            />
+          </div>
+          <div>
+            <label htmlFor="enquiry-email" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Your Email Address
+            </label>
+            <input
+              id="enquiry-email"
+              type="email"
+              required
+              value={formData.email}
+              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              placeholder="Enter Mail Address"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            />
+          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <input
-            type="tel"
-            required
-            value={formData.phone}
-            onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-            placeholder="Phone Number *"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          />
-          <input
-            type="text"
-            required
-            value={formData.city}
-            onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-            placeholder="City *"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          />
+          <div>
+            <label htmlFor="enquiry-phone" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Your Phone Number
+            </label>
+            <input
+              id="enquiry-phone"
+              type="tel"
+              required
+              value={formData.phone}
+              onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+              placeholder="Enter Phone Number"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            />
+          </div>
+          <div>
+            <label htmlFor="enquiry-city" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Your Location - City
+            </label>
+            <input
+              id="enquiry-city"
+              type="text"
+              required
+              value={formData.city}
+              onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+              placeholder="Enter Location - City"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            />
+          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <select
-            value={formData.product}
-            onChange={(e) => setFormData({ ...formData, product: e.target.value })}
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          >
-            {productsData.map((p) => (
-              <option key={p.slug} value={p.name}>
-                {p.name}
-              </option>
-            ))}
-          </select>
-          <input
-            type="text"
-            value={formData.quantity}
-            onChange={(e) => setFormData({ ...formData, quantity: e.target.value })}
-            placeholder="Quantity / kW Rating"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-          />
+          <div>
+            <label htmlFor="enquiry-product" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Select Product?
+            </label>
+            <select
+              id="enquiry-product"
+              value={formData.product}
+              onChange={(e) => setFormData({ ...formData, product: e.target.value })}
+              className="w-full rounded-xs border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 focus:outline-none focus:border-primary-blue"
+            >
+              {productsData.map((p) => (
+                <option key={p.slug} value={p.name}>
+                  {p.name}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <label htmlFor="enquiry-quantity" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              Enter Quantity
+            </label>
+            <input
+              id="enquiry-quantity"
+              type="text"
+              value={formData.quantity}
+              onChange={(e) => setFormData({ ...formData, quantity: e.target.value })}
+              placeholder="Enter Quantity"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            />
+          </div>
         </div>
 
-        <textarea
-          rows={4}
-          value={formData.message}
-          onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-          placeholder="Project requirements or delivery details..."
-          className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
-        />
+        <div>
+          <label htmlFor="enquiry-message" className="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+            Message Details
+          </label>
+          <input
+            id="enquiry-message"
+            type="text"
+            value={formData.message}
+            onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+            placeholder="Enter Message"
+            className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+          />
+        </div>
 
         <button
           type="submit"
           disabled={isSubmitting}
-          className="uiverse-hover-fill uiverse-hover-fill-blue inline-flex items-center gap-2 px-7 py-3 rounded-lg bg-primary-orange text-white font-bold text-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+          className="uiverse-hover-fill uiverse-hover-fill-orange w-full inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xs bg-primary-blue text-white font-bold text-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed mt-2"
         >
           <Send size={15} />
-          <span>{isSubmitting ? 'Submitting...' : 'Submit Enquiry'}</span>
+          <span>{isSubmitting ? 'Submitting...' : 'Submit Message'}</span>
         </button>
       </form>
     </div>

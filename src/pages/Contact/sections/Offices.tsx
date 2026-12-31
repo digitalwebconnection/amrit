@@ -37,7 +37,7 @@ export const Offices: React.FC = () => {
 
   return (
     <section className="py-16 lg:py-20 bg-white border-b border-slate-200 relative overflow-hidden">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl relative z-10">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
         {/* Centered Header Matching Reference */}
         <motion.div
           initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 18 }}
@@ -84,7 +84,7 @@ export const Offices: React.FC = () => {
                   delay: idx * 0.12,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="group relative bg-white rounded-xl border border-slate-200/90 shadow-[0_14px_35px_-6px_rgba(15,23,42,0.14)] hover:shadow-[0_22px_45px_-8px_rgba(32,58,150,0.24)] hover:border-primary-orange/60 p-7 pt-10 transition-all duration-300"
+                className="group relative bg-white rounded-xl border border-slate-200/90 shadow-[0_14px_35px_-6px_rgba(15,23,42,0.64)] hover:shadow-[0_22px_45px_-8px_rgba(32,58,150,0.84)] hover:border-primary-orange/60 p-7 pt-10 transition-all duration-300"
               >
                 {/* Overlapping Top-Left Circular Icon Badge */}
                 <div className="-mt-16 mb-5 w-16 h-16 rounded-full bg-primary-blue group-hover:bg-primary-orange border-4 border-white shadow-md flex items-center justify-center text-white transition-colors duration-300">

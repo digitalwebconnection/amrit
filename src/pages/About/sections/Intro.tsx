@@ -9,8 +9,8 @@ export const Intro: React.FC = () => {
         <div className="lg:col-span-6">
           <div className=" overflow-hidden shadow-xl shadow-black border border-slate-200 bg-white">
             <img
-              src="/generated/product-sets/amrit_partner_banner.webp"
-              alt="Amrit Electricals Complete Solar Equipment Range"
+              src="/generated/product-sets/amrit_about_depot.webp"
+              alt="Amrit Electricals Wholesale Solar Depot & Engineering"
               loading="lazy"
               width={1200}
               height={900}

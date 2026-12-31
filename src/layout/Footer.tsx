@@ -190,12 +190,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                   Products
                 </Link>
               </li>
-             
+
               <li className="flex items-center gap-5">
                 <Link to="/gallery" className="hover:text-primary-orange transition-colors">
                   Gallery
                 </Link>
-               
+
               </li>
               <li>
                 <Link to="/career" className="hover:text-primary-orange transition-colors">
@@ -208,7 +208,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                 </Link>
               </li>
               <li>
-                 <Link to="/news" className="hover:text-primary-orange transition-colors">
+                <Link to="/news" className="hover:text-primary-orange transition-colors">
                   Blogs
                 </Link>
               </li>
