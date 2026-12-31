@@ -58,7 +58,7 @@ export const FeaturedProducts: React.FC<FeaturedProductsProps> = () => {
         </motion.div>
 
         {/* 3-Column Animated Product Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
           {featured.map((prod, idx) => {
             const Icon = prod.icon;
             return (
@@ -84,7 +84,7 @@ export const FeaturedProducts: React.FC<FeaturedProductsProps> = () => {
                       src={prod.image}
                       alt={prod.name}
                       loading="lazy"
-                      className="w-full h-full object-fill transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-full object-contain lg:object-fill transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
 

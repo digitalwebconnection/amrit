@@ -142,7 +142,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className="w-9 h-9 rounded-full bg-slate-100 hover:bg-primary-orange text-primary-blue hover:text-white flex items-center justify-center transition-all hover:-translate-y-0.5"
+                  className="w-11 h-11 lg:w-9 lg:h-9 rounded-full bg-slate-100 hover:bg-primary-orange text-primary-blue hover:text-white flex items-center justify-center transition-all hover:-translate-y-0.5"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -249,7 +249,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="w-full bg-white/95 text-slate-800 placeholder-slate-400 px-4 py-3 text-sm rounded-xs focus:outline-none focus:ring-2 focus:ring-primary-orange"
+                className="w-full bg-white/95 text-slate-800 placeholder-slate-400 px-4 py-3 text-base lg:text-sm rounded-xs focus:outline-none focus:ring-2 focus:ring-primary-orange"
               />
               <button
                 type="submit"
@@ -322,7 +322,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
       </div>
 
       {/* Bottom Copyright Strip */}
-      <div className="bg-[#0f1d52]/90 border-t border-white/10 py-4">
+      <div className="bg-[#0f1d52]/90 border-t border-white/10 pt-4 pb-20 lg:py-4">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-blue-100 font-medium">
           <p>&copy; {currentYear} Amrit Electricals. All rights reserved.</p>
 
@@ -332,17 +332,17 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
               href="https://digitalwebconnection.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-primary-orange hover:text-white transition-colors font-semibold"
+              className="text-primary-orange hover:text-white transition-colors font-semibold inline-flex items-center min-h-[44px] lg:min-h-0"
             >
               Digital Web Connection
             </a>
           </div>
 
           <div className="flex items-center gap-6">
-            <Link to="/terms" className="hover:text-primary-orange transition-colors">
+            <Link to="/terms" className="hover:text-primary-orange transition-colors inline-flex items-center min-h-[44px] lg:min-h-0">
               Terms &amp; Conditions
             </Link>
-            <Link to="/privacy-policy" className="hover:text-primary-orange transition-colors">
+            <Link to="/privacy-policy" className="hover:text-primary-orange transition-colors inline-flex items-center min-h-[44px] lg:min-h-0">
               Privacy Policy
             </Link>
           </div>

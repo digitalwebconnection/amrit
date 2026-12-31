@@ -10,7 +10,7 @@ export const RelatedProducts: React.FC<RelatedProductsProps> = ({ items }) => {
   return (
     <div className="mt-10 pt-8 border-t border-slate-200">
       <h3 className="text-xl font-bold text-slate-900 mb-5">Related Products</h3>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {items.map((rel) => (
           <Link
             key={rel.slug}
@@ -22,7 +22,7 @@ export const RelatedProducts: React.FC<RelatedProductsProps> = ({ items }) => {
                 src={rel.image}
                 alt={rel.name}
                 loading="lazy"
-                className="w-full h-full object-fill group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-contain lg:object-fill group-hover:scale-105 transition-transform duration-500"
               />
             </div>
             <div className="p-3.5">

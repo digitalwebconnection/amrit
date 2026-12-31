@@ -117,7 +117,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact }) => {
 
           <div className="container mx-auto px-4 md:px-6 flex justify-between items-center py-3.5 lg:py-4 gap-4 relative z-10">
             <Link to="/" className="flex items-center shrink-0">
-              <img src={logo} alt="Amrit Electricals Logo" width={200} height={56} className="h-11 lg:h-14 w-auto object-contain" />
+              <img src={logo} alt="Amrit Electricals Logo" width={200} height={56} className="h-9 sm:h-11 lg:h-14 w-auto object-contain" />
             </Link>
 
             <div className="hidden lg:flex items-center gap-5 xl:gap-7">
@@ -174,18 +174,18 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact }) => {
               </button>
             </div>
 
-            <div className="flex items-center gap-3 lg:hidden">
+            <div className="flex items-center gap-2 sm:gap-3 lg:hidden">
               <button
                 type="button"
                 onClick={onOpenContact}
-                className="bg-primary-orange text-white px-4 py-2 text-sm rounded-md font-bold cursor-pointer"
+                className="bg-primary-orange text-white px-3.5 sm:px-4 py-2 min-h-[44px] text-sm rounded-md font-bold cursor-pointer"
               >
                 Quote
               </button>
               <button
                 type="button"
                 aria-label="Open navigation menu"
-                className="text-gray-900 p-2 bg-gray-50 rounded-md cursor-pointer"
+                className="text-gray-900 p-2 min-w-[44px] min-h-[44px] flex items-center justify-center bg-gray-50 rounded-md cursor-pointer"
                 onClick={() => setIsMobileMenuOpen(true)}
               >
                 <Menu size={24} />
@@ -243,18 +243,18 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact }) => {
             </button>
           </div>
 
-          <div className="flex items-center gap-3 lg:hidden">
+          <div className="flex items-center gap-2 sm:gap-3 lg:hidden">
             <button
               type="button"
               onClick={onOpenContact}
-              className="bg-primary-orange text-white px-4 py-1.5 text-sm rounded-md font-bold shadow-xs cursor-pointer"
+              className="bg-primary-orange text-white px-3.5 sm:px-4 py-1.5 min-h-[44px] text-sm rounded-md font-bold shadow-xs cursor-pointer"
             >
               Quote
             </button>
             <button
               type="button"
               aria-label="Open navigation menu"
-              className="text-gray-900 p-1 bg-gray-100 rounded-md cursor-pointer"
+              className="text-gray-900 p-1 min-w-[44px] min-h-[44px] flex items-center justify-center bg-gray-100 rounded-md cursor-pointer"
               onClick={() => setIsMobileMenuOpen(true)}
             >
               <Menu size={24} />

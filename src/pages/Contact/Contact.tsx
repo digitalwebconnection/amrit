@@ -49,7 +49,7 @@ export const Contact: React.FC = () => {
             viewport={{ once: true, amount: 0.25 }}
             whileHover={shouldReduceMotion ? undefined : { y: -4 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 -mt-43"
+            className="lg:col-span-5 lg:-mt-43"
           >
             <div className="overflow-hidden bg-white shadow-sm group">
               <img

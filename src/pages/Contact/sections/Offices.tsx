@@ -69,7 +69,7 @@ export const Offices: React.FC = () => {
         </motion.div>
 
         {/* 3 Floating-Icon Office Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-14 md:gap-8 pt-4">
           {officeCards.map((card, idx) => {
             const Icon = card.icon;
             return (

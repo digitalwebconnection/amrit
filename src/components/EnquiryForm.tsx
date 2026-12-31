@@ -104,7 +104,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="Enter Name"
-              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
             />
           </div>
           <div>
@@ -118,7 +118,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               placeholder="Enter Mail Address"
-              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
             />
           </div>
         </div>
@@ -135,7 +135,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               placeholder="Enter Phone Number"
-              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
             />
           </div>
           <div>
@@ -149,7 +149,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               value={formData.city}
               onChange={(e) => setFormData({ ...formData, city: e.target.value })}
               placeholder="Enter Location - City"
-              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
             />
           </div>
         </div>
@@ -163,7 +163,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               id="enquiry-product"
               value={formData.product}
               onChange={(e) => setFormData({ ...formData, product: e.target.value })}
-              className="w-full rounded-xs border border-slate-200 bg-white px-4 py-3 text-sm text-slate-700 focus:outline-none focus:border-primary-blue"
+              className="w-full rounded-xs border border-slate-200 bg-white px-4 py-3 text-base lg:text-sm text-slate-700 focus:outline-none focus:border-primary-blue"
             >
               {productsData.map((p) => (
                 <option key={p.slug} value={p.name}>
@@ -182,7 +182,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
               value={formData.quantity}
               onChange={(e) => setFormData({ ...formData, quantity: e.target.value })}
               placeholder="Enter Quantity"
-              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+              className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
             />
           </div>
         </div>
@@ -197,7 +197,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
             value={formData.message}
             onChange={(e) => setFormData({ ...formData, message: e.target.value })}
             placeholder="Enter Message"
-            className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
+            className="w-full rounded-xs bg-slate-100/90 px-4 py-3 text-base lg:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-blue/25 focus:bg-white transition-colors"
           />
         </div>
 

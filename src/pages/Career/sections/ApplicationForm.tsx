@@ -98,7 +98,7 @@ export const ApplicationForm: React.FC = () => {
             required
             value={formData.name}
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
+            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-base lg:text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
           />
         </div>
 
@@ -112,7 +112,7 @@ export const ApplicationForm: React.FC = () => {
             required
             value={formData.email}
             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
+            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-base lg:text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
           />
         </div>
 
@@ -126,7 +126,7 @@ export const ApplicationForm: React.FC = () => {
             required
             value={formData.subject}
             onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
+            className="w-full rounded-sm bg-slate-100 border border-slate-200/80 px-4 py-3 text-base lg:text-sm text-slate-900 focus:outline-none focus:border-primary-blue focus:bg-white transition-colors"
           />
         </div>
 
@@ -156,7 +156,7 @@ export const ApplicationForm: React.FC = () => {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="w-full py-3.5 rounded-sm bg-primary-blue hover:bg-primary-orange text-white font-bold text-sm transition-colors duration-300 cursor-pointer shadow-sm disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full min-h-[44px] py-3.5 rounded-sm bg-primary-blue hover:bg-primary-orange text-white font-bold text-sm transition-colors duration-300 cursor-pointer shadow-sm disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {isSubmitting ? 'Submitting...' : 'Submit'}
         </button>

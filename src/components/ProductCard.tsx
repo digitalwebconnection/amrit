@@ -21,7 +21,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onGetQuote })
           loading="lazy"
           width={400}
           height={300}
-          className="w-full h-full object-fill group-hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-contain lg:object-fill group-hover:scale-105 transition-transform duration-500"
         />
         <span className="absolute top-3 left-3 inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-blue-50 text-primary-blue text-[10px] font-bold border border-blue-100">
           <BadgeCheck size={11} className="text-primary-orange" />
@@ -49,14 +49,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onGetQuote })
             <button
               type="button"
               onClick={() => onGetQuote(product.name)}
-              className="uiverse-hover-fill uiverse-hover-fill-blue flex-1 py-2.5 px-3 rounded-lg bg-primary-orange text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
+              className="uiverse-hover-fill uiverse-hover-fill-blue flex-1 min-h-[44px] lg:min-h-0 py-2.5 px-3 rounded-lg bg-primary-orange text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
             >
               Get Quote
             </button>
           ) : (
             <Link
               to={`/product/${product.slug}`}
-              className="flex-1 text-center py-2.5 px-3 rounded-lg bg-primary-blue hover:bg-primary-orange text-white text-xs font-bold uppercase tracking-wider transition-colors"
+              className="flex-1 min-h-[44px] lg:min-h-0 flex items-center justify-center text-center py-2.5 px-3 rounded-lg bg-primary-blue hover:bg-primary-orange text-white text-xs font-bold uppercase tracking-wider transition-colors"
             >
               Read More
             </Link>
@@ -64,7 +64,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onGetQuote })
           <Link
             to={`/product/${product.slug}`}
             aria-label={`View ${product.name}`}
-            className="p-2.5 rounded-lg bg-slate-100 hover:bg-primary-blue text-slate-700 hover:text-white transition-colors"
+            className="p-2.5 min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-0 flex items-center justify-center rounded-lg bg-slate-100 hover:bg-primary-blue text-slate-700 hover:text-white transition-colors"
           >
             <ArrowRight size={15} />
           </Link>

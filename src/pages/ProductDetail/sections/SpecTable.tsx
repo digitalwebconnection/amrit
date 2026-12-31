@@ -9,7 +9,12 @@ export const SpecTable: React.FC<SpecTableProps> = ({ specs }) => {
   return (
     <div>
       <h2 className="text-lg font-bold text-slate-900 mb-3">Product Specification</h2>
-      <div className="border border-slate-200 rounded-lg overflow-hidden">
+      <div
+        role="region"
+        aria-label="Product specification table"
+        tabIndex={0}
+        className="border border-slate-200 rounded-lg overflow-x-auto"
+      >
         <table className="w-full text-xs sm:text-sm border-collapse">
           <tbody>
             {specs.map((spec, idx) => (

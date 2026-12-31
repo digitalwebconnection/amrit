@@ -408,7 +408,7 @@ export const Testimonials: React.FC = () => {
                     type="button"
                     onClick={prevReview}
                     aria-label="Previous review"
-                    className="w-10 h-10 rounded-full bg-slate-100 hover:bg-primary-blue text-slate-700 hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer group"
+                    className="w-11 h-11 lg:w-10 lg:h-10 rounded-full bg-slate-100 hover:bg-primary-blue text-slate-700 hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer group"
                   >
                     <ChevronLeft size={18} className="group-hover:-translate-x-0.5 transition-transform" />
                   </button>
@@ -416,7 +416,7 @@ export const Testimonials: React.FC = () => {
                     type="button"
                     onClick={nextReview}
                     aria-label="Next review"
-                    className="w-10 h-10 rounded-full bg-primary-orange hover:bg-primary-blue text-white flex items-center justify-center transition-all duration-200 shadow-sm cursor-pointer group"
+                    className="w-11 h-11 lg:w-10 lg:h-10 rounded-full bg-primary-orange hover:bg-primary-blue text-white flex items-center justify-center transition-all duration-200 shadow-sm cursor-pointer group"
                   >
                     <ChevronRight size={18} className="group-hover:translate-x-0.5 transition-transform" />
                   </button>

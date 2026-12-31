@@ -16,14 +16,14 @@ export const Lightbox: React.FC<LightboxProps> = ({ item, onClose }) => {
       onClick={onClose}
     >
       <div
-        className="relative max-w-4xl rounded-2xl overflow-hidden shadow-2xl"
+        className="relative max-w-4xl max-h-[90dvh] overflow-y-auto rounded-2xl shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close lightbox"
-          className="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-black/60 hover:bg-primary-orange text-white flex items-center justify-center cursor-pointer transition-colors"
+          className="absolute top-3 right-3 z-20 w-11 h-11 lg:w-9 lg:h-9 rounded-full bg-black/60 hover:bg-primary-orange text-white flex items-center justify-center cursor-pointer transition-colors"
         >
           <X size={20} />
         </button>

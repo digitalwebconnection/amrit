@@ -117,7 +117,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
     <AnimatePresence>
       {isOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-50 flex items-start md:items-center justify-center p-3 sm:p-6 overflow-y-auto"
           role="dialog"
           aria-modal="true"
           aria-labelledby="quote-modal-title"
@@ -143,7 +143,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
               shouldReduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.97, y: 10 }
             }
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="relative w-full max-w-2xl bg-white rounded-2xl shadow-[0_25px_70px_-15px_rgba(15,23,42,0.5)] border border-slate-200/80 overflow-hidden z-10 grid grid-cols-1 md:grid-cols-12"
+            className="relative my-auto w-full max-w-2xl max-h-[calc(100dvh-1.5rem)] md:max-h-[90dvh] overflow-y-auto bg-white rounded-2xl shadow-[0_25px_70px_-15px_rgba(15,23,42,0.5)] border border-slate-200/80 z-10 grid grid-cols-1 md:grid-cols-12"
           >
             {/* Left Branded Info Column */}
             <div className="md:col-span-5 bg-linear-to-br from-[#16286b] via-primary-blue to-[#0f1d52] text-white p-6 sm:p-7 flex flex-col justify-between relative overflow-hidden">
@@ -226,7 +226,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                   type="button"
                   onClick={onClose}
                   aria-label="Close"
-                  className="text-slate-400 hover:text-slate-700 p-1.5 rounded-full hover:bg-slate-100 transition-colors cursor-pointer -mr-1 -mt-1"
+                  className="text-slate-400 hover:text-slate-700 w-11 h-11 lg:w-8 lg:h-8 flex items-center justify-center rounded-full hover:bg-slate-100 transition-colors cursor-pointer -mr-1 -mt-1"
                 >
                   <X size={18} />
                 </button>
@@ -260,7 +260,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                       value={formData.name}
                       onChange={handleChange}
                       placeholder="Your Name or Company"
-                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
+                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-base lg:text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
                     />
                   </div>
                 </div>
@@ -286,7 +286,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                         value={formData.phone}
                         onChange={handleChange}
                         placeholder="10-digit number"
-                        className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
+                        className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-base lg:text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
                       />
                     </div>
                   </div>
@@ -305,7 +305,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="name@company.com"
-                        className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
+                        className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-base lg:text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all"
                       />
                     </div>
                   </div>
@@ -323,7 +323,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                       name="service"
                       value={formData.service}
                       onChange={handleChange}
-                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-xs sm:text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all cursor-pointer"
+                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-base lg:text-sm text-slate-900 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all cursor-pointer"
                     >
                       {defaultProduct && (
                         <option value={defaultProduct}>{defaultProduct}</option>
@@ -352,7 +352,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Brief details or required kW capacity..."
-                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all resize-none leading-normal"
+                      className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-200 rounded-lg text-base lg:text-sm text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-none focus:border-primary-orange focus:ring-2 focus:ring-primary-orange/15 transition-all resize-none leading-normal"
                     />
                   </div>
                 </div>
@@ -361,7 +361,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose, def
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-2.5 px-4 bg-primary-orange hover:bg-primary-blue text-white font-bold text-sm rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer disabled:opacity-75 shadow-md shadow-primary-orange/20 hover:shadow-primary-blue/20 mt-1"
+                  className="w-full min-h-[44px] py-2.5 px-4 bg-primary-orange hover:bg-primary-blue text-white font-bold text-sm rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer disabled:opacity-75 shadow-md shadow-primary-orange/20 hover:shadow-primary-blue/20 mt-1"
                 >
                   <span>{isSubmitting ? 'Submitting...' : 'Submit Request'}</span>
                   {!isSubmitting && <ArrowRight size={16} />}

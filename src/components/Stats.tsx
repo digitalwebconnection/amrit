@@ -49,7 +49,7 @@ export const Stats: React.FC = () => {
       <div className=" px-4 sm:px-6 lg:px-4 ">
         <div
           ref={ref}
-          className="relative rounded-xl overflow-hidden shadow-xl  h-80 border border-blue-900/20"
+          className="relative rounded-xl overflow-hidden shadow-xl min-h-80 lg:h-80 border border-blue-900/20"
         >
           {/* Solar Field Background Image */}
           <img

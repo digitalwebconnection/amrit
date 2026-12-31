@@ -45,9 +45,9 @@ export const WhatsAppWidget: React.FC = () => {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end font-sans">
+    <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end font-sans">
       {isOpen && (
-        <div className="w-80 sm:w-88 rounded-xl shadow-2xl overflow-hidden mb-3 flex flex-col border border-black/10">
+        <div className="w-[calc(100vw-2rem)] max-w-80 sm:w-88 rounded-xl shadow-2xl overflow-hidden mb-3 flex flex-col border border-black/10">
           {/* HEADER */}
           <div className="bg-[#4b9e76] text-white px-4 py-3 flex items-center justify-between shadow-xs">
             <div className="flex items-center">
@@ -59,7 +59,7 @@ export const WhatsAppWidget: React.FC = () => {
             <button
               type="button"
               onClick={() => setIsOpen(false)}
-              className="w-8 h-8 rounded-full hover:bg-white/15 text-white flex items-center justify-center transition-colors cursor-pointer"
+              className="w-11 h-11 lg:w-8 lg:h-8 rounded-full hover:bg-white/15 text-white flex items-center justify-center transition-colors cursor-pointer"
               aria-label="Close WhatsApp chat"
             >
               <ChevronDown size={22} strokeWidth={2.2} />
@@ -68,7 +68,7 @@ export const WhatsAppWidget: React.FC = () => {
 
           {/* CHAT BODY WITH WHATSAPP WALLPAPER */}
           <div
-            className="bg-[#efeae2] p-4 flex flex-col justify-between h-80"
+            className="bg-[#efeae2] p-4 flex flex-col justify-between h-[min(20rem,52dvh)] sm:h-80"
             style={{
               backgroundImage: `url("data:image/svg+xml,${WHATSAPP_WALLPAPER_SVG}")`,
               backgroundRepeat: 'repeat',
@@ -97,7 +97,7 @@ export const WhatsAppWidget: React.FC = () => {
                   id="whatsapp_message"
                   name="whatsapp_message"
                   autoComplete="off"
-                  className="w-full bg-transparent text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none"
+                  className="w-full bg-transparent text-base lg:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none"
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   onKeyDown={handleKeyDown}
@@ -109,7 +109,7 @@ export const WhatsAppWidget: React.FC = () => {
                 type="button"
                 onClick={handleSend}
                 aria-label="Send WhatsApp message"
-                className={`w-10 h-10 rounded-full flex items-center justify-center text-white shrink-0 shadow-xs transition-colors cursor-pointer ${
+                className={`w-11 h-11 lg:w-10 lg:h-10 rounded-full flex items-center justify-center text-white shrink-0 shadow-xs transition-colors cursor-pointer ${
                   trimmed
                     ? 'bg-[#4b9e76] hover:bg-[#3f8764]'
                     : 'bg-[#b3c7d6] hover:bg-[#9bb5c8]'

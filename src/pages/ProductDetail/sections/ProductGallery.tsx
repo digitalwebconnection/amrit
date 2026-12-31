@@ -18,7 +18,7 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({ title, images })
         <img
           src={images[activeIndex] || images[0]}
           alt={title}
-          className="w-full h-64 sm:h-72 object-fill block"
+          className="w-full h-64 sm:h-72 object-contain lg:object-fill block"
         />
       </div>
       {images.length > 1 && (

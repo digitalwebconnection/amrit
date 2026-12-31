@@ -38,7 +38,7 @@ export const ProductInfo: React.FC<ProductInfoProps> = ({
           <button
             type="button"
             onClick={onDownloadDatasheet}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-slate-300 hover:border-primary-blue text-slate-700 hover:text-primary-blue font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 min-h-[44px] lg:min-h-0 px-3.5 py-1.5 rounded-md border border-slate-300 hover:border-primary-blue text-slate-700 hover:text-primary-blue font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
           >
             <Download size={13} />
             <span>Datasheet</span>
@@ -47,7 +47,7 @@ export const ProductInfo: React.FC<ProductInfoProps> = ({
             <button
               type="button"
               onClick={onGetQuote}
-              className="px-4 py-1.5 rounded-md bg-primary-orange hover:bg-primary-blue text-white font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
+              className="min-h-[44px] lg:min-h-0 px-4 py-1.5 rounded-md bg-primary-orange hover:bg-primary-blue text-white font-bold text-xs uppercase tracking-wider transition-colors cursor-pointer"
             >
               Get Quote
             </button>

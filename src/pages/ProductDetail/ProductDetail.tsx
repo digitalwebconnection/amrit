@@ -199,11 +199,11 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenContact }) =
                 onChange={(e) => setSidebarSearch(e.target.value)}
                 placeholder="Search products..."
                 aria-label="Search products"
-                className="flex-1 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
+                className="flex-1 min-w-0 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-base lg:text-sm focus:outline-none focus:border-primary-blue focus:bg-white"
               />
               <button
                 type="submit"
-                className="px-4 py-2 rounded-lg bg-primary-blue hover:bg-primary-orange text-white text-sm font-semibold transition-colors cursor-pointer inline-flex items-center gap-1.5"
+                className="px-4 py-2 min-h-[44px] lg:min-h-0 rounded-lg bg-primary-blue hover:bg-primary-orange text-white text-sm font-semibold transition-colors cursor-pointer inline-flex items-center gap-1.5"
               >
                 <Search size={15} />
                 <span>Search</span>
@@ -223,7 +223,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenContact }) =
                 <li key={item.slug}>
                   <Link
                     to={`/product/${item.slug}`}
-                    className={`flex items-center justify-between px-3 py-2 rounded-lg text-xs sm:text-sm font-medium transition-colors ${item.slug === product.slug
+                    className={`flex items-center justify-between min-h-[44px] lg:min-h-0 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium transition-colors ${item.slug === product.slug
                         ? 'bg-blue-50 text-primary-blue font-bold border-l-4 border-primary-orange'
                         : 'text-slate-600 hover:bg-slate-50 hover:text-primary-orange'
                       }`}
@@ -246,7 +246,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenContact }) =
             </p>
             <a
               href="tel:+919700705020"
-              className="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm mb-3 transition-colors"
+              className="flex items-center justify-center gap-2 w-full min-h-[44px] lg:min-h-0 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm mb-3 transition-colors"
             >
               <PhoneCall size={16} className="text-primary-orange" />
               <span>+91 97007 05020</span>
@@ -255,7 +255,7 @@ export const ProductDetail: React.FC<ProductDetailProps> = ({ onOpenContact }) =
               <button
                 type="button"
                 onClick={() => onOpenContact(product.name)}
-                className="w-full py-2.5 rounded-lg bg-primary-orange hover:bg-white hover:text-primary-blue text-white font-bold text-sm transition-colors cursor-pointer"
+                className="w-full min-h-[44px] lg:min-h-0 py-2.5 rounded-lg bg-primary-orange hover:bg-white hover:text-primary-blue text-white font-bold text-sm transition-colors cursor-pointer"
               >
                 Get Quote
               </button>

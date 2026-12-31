@@ -58,7 +58,7 @@ export const City: React.FC<CityProps> = ({ citySlug, onOpenContact }) => {
       <CityProducts city={cityInfo} onOpenContact={onOpenContact} />
       <CityVideo cityName={cityInfo.name} />
       <section className="py-14 bg-slate-50 border-b border-slate-200">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <Distributor cityName={cityInfo.name} />
           <Dealer cityName={cityInfo.name} />
           <AcdbDcdb cityName={cityInfo.name} />
