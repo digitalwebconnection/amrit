@@ -49,7 +49,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onGetQuote })
             <button
               type="button"
               onClick={() => onGetQuote(product.name)}
-              className="flex-1 py-2.5 px-3 rounded-lg bg-primary-orange hover:bg-primary-blue text-white text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
+              className="uiverse-hover-fill uiverse-hover-fill-blue flex-1 py-2.5 px-3 rounded-lg bg-primary-orange text-white text-xs font-bold uppercase tracking-wider cursor-pointer"
             >
               Get Quote
             </button>

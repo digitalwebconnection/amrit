@@ -165,7 +165,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="inline-flex items-center gap-2 px-7 py-3 rounded-lg bg-primary-orange hover:bg-primary-blue text-white font-bold text-sm transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+          className="uiverse-hover-fill uiverse-hover-fill-blue inline-flex items-center gap-2 px-7 py-3 rounded-lg bg-primary-orange text-white font-bold text-sm cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
         >
           <Send size={15} />
           <span>{isSubmitting ? 'Submitting...' : 'Submit Enquiry'}</span>

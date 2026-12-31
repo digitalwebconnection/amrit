@@ -73,7 +73,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-4 lg:-mt-8 bg-white text-slate-700 rounded-lg border-t-4 border-primary-orange shadow-[0_20px_50px_-10px_rgba(0,0,0,0.35)] p-7 sm:p-8 text-center"
+            className="lg:col-span-3 lg:-mt-14 bg-white text-slate-700 rounded-lg border-t-4 border-primary-orange shadow-[0_20px_50px_-10px_rgba(0,0,0,0.35)] p-7 sm:p-8 text-center"
           >
             <Link
               to="/"
@@ -83,12 +83,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
               <img src={logo} alt="Amrit Electricals Logo" width={200} height={56} className="h-14 w-auto object-contain mx-auto" />
             </Link>
 
-            <div className="mb-3">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-primary-blue border border-blue-100 text-[11px] font-bold uppercase tracking-wider">
-                Authorized Adani &amp; Polycab Partner
-              </span>
-            </div>
-
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
               Amrit Electricals is a one stop solution for all product requirements across Solar Rooftop &amp; Electrical Projects.
             </p>
@@ -97,7 +91,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
               <button
                 type="button"
                 onClick={onOpenContact}
-                className="inline-flex items-center justify-center gap-2 px-7 py-2.5 bg-primary-blue hover:bg-primary-orange text-white text-xs sm:text-sm font-bold rounded-xs shadow-sm transition-colors cursor-pointer mb-6"
+                className="uiverse-hover-fill uiverse-hover-fill-orange inline-flex items-center justify-center gap-2 px-7 py-2.5 bg-primary-blue text-white text-xs sm:text-sm font-bold rounded-xs shadow-sm cursor-pointer mb-6"
               >
                 <span>Get In Touch</span>
                 <ArrowRight size={15} />
@@ -227,7 +221,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-3 lg:pt-12"
+            className="lg:col-span-4 lg:pt-12"
           >
             <div className="mb-5">
               <h3 className="text-lg font-extrabold text-white">Newsletter</h3>
@@ -260,7 +254,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-primary-orange hover:bg-orange-600 text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xs flex items-center justify-center gap-2 transition-colors cursor-pointer shadow-md disabled:opacity-60 disabled:cursor-not-allowed"
+                className="uiverse-hover-fill uiverse-hover-fill-blue w-full bg-primary-orange text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xs flex items-center justify-center gap-2 cursor-pointer shadow-md disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 <span>{isSubmitting ? 'Subscribing...' : 'Subscribe Now'}</span>
                 <Send size={14} />

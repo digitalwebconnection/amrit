@@ -104,3 +104,54 @@
 .group:hover .group-hover-rotate-y-180 {
   transform: rotateY(180deg);
 }
+
+/*
+From Uiverse.io by cssbuttons-io - https://uiverse.io/cssbuttons-io/slippery-jellyfish-67
+MIT License, Copyright (c) cssbuttons-io (cssbuttons.io)
+Adapted to use Amrit Electricals brand colors (primary-blue / primary-orange) for hover animation only.
+*/
+.uiverse-hover-fill {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.5s;
+}
+
+.uiverse-hover-fill::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  background: var(--uiverse-fill, var(--color-primary-blue));
+  min-height: 150px;
+  min-width: 200px;
+  width: 220%;
+  height: 400%;
+  border-radius: 50%;
+  top: 100%;
+  left: 100%;
+  transition: all 0.7s;
+}
+
+.uiverse-hover-fill:hover {
+  color: #fff;
+}
+
+.uiverse-hover-fill:hover::before {
+  top: -60%;
+  left: -40%;
+}
+
+.uiverse-hover-fill:active::before {
+  background: var(--uiverse-active, #16286b);
+  transition: background 0s;
+}
+
+.uiverse-hover-fill-orange {
+  --uiverse-fill: var(--color-primary-orange);
+  --uiverse-active: var(--color-orange-600);
+}
+
+.uiverse-hover-fill-blue {
+  --uiverse-fill: var(--color-primary-blue);
+  --uiverse-active: var(--color-blue-700);
+}

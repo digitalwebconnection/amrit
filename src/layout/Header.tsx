@@ -167,7 +167,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact }) => {
               <button
                 type="button"
                 onClick={onOpenContact}
-                className="inline-flex items-center justify-center gap-1.5 font-semibold bg-primary-orange hover:bg-primary-blue text-white rounded-lg px-6 py-3 text-sm shadow-md shadow-primary-orange/20 hover:shadow-primary-blue/20 shrink-0 ml-1 transition-all cursor-pointer"
+                className="uiverse-hover-fill uiverse-hover-fill-blue inline-flex items-center justify-center gap-1.5 font-semibold bg-primary-orange text-white rounded-lg px-6 py-3 text-sm shadow-md shadow-primary-orange/20 hover:shadow-primary-blue/20 shrink-0 ml-1 transition-shadow cursor-pointer"
               >
                 <span>Get A Quote</span>
                 <ArrowUpRight size={16} />

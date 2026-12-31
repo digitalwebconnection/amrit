@@ -82,7 +82,7 @@ export const ProductShowcase: React.FC<ProductShowcaseProps> = ({ onOpenContact 
                 <button
                   type="button"
                   onClick={handleAction}
-                  className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-primary-orange hover:bg-primary-blue text-white font-semibold text-sm rounded-lg shadow-md shadow-primary-orange/25 hover:shadow-primary-blue/25 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+                  className="uiverse-hover-fill uiverse-hover-fill-blue inline-flex items-center gap-2.5 px-7 py-3.5 bg-primary-orange text-white font-semibold text-sm rounded-lg shadow-md shadow-primary-orange/25 hover:shadow-primary-blue/25 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
                 >
                   <span>Read More</span>
                   <ArrowRight size={16} />
