@@ -1,57 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core Pages -->
+  <url><loc>https://www.amritelectricals.com/</loc></url>
+  <url><loc>https://www.amritelectricals.com/about-us</loc></url>
+  <url><loc>https://www.amritelectricals.com/shop</loc></url>
+  <url><loc>https://www.amritelectricals.com/gallery</loc></url>
+  <url><loc>https://www.amritelectricals.com/career</loc></url>
+  <url><loc>https://www.amritelectricals.com/news</loc></url>
+  <url><loc>https://www.amritelectricals.com/contact</loc></url>
+  <url><loc>https://www.amritelectricals.com/terms</loc></url>
+  <url><loc>https://www.amritelectricals.com/privacy-policy</loc></url>
 
-  <!-- 1. Homepage (Primary Landing Page) -->
-  <url>
-    <loc>https://www.amritelectricals.com/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-    
-    <!-- Visual & 3D Engineering Images for Google Image Search -->
-    <image:image>
-      <image:loc>https://www.amritelectricals.com/images/commercial_solar_rooftop.webp</image:loc>
-      <image:title>Commercial Rooftop Solar EPC Installation</image:title>
-      <image:caption>3D Architectural Visualization of Commercial Solar Rooftop Installation by Amrit Electricals</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.amritelectricals.com/images/solar_epc_engineering.webp</image:loc>
-      <image:title>Solar EPC Layout &amp; Engineering Studio</image:title>
-      <image:caption>Solar Single Line Diagram and 3D PVSyst Shadow Analysis Engineering Studio</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.amritelectricals.com/images/why_choose_advantage.webp</image:loc>
-      <image:title>Complete Solar Rooftop Ecosystem &amp; Net-Metering</image:title>
-      <image:caption>Integrated Solar BOS Inverter, Distribution Panel and Smart Net-Meter System</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.amritelectricals.com/images/certifications_showcase.webp</image:loc>
-      <image:title>MNRE CEIG and ISO Accreditations</image:title>
-      <image:caption>Tier-1 Solar Engineering Compliance and Grid Synchronization Standards</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.amritelectricals.com/images/channel_partner_ecosystem.webp</image:loc>
-      <image:title>Authorized Channel Partner Distribution Hub</image:title>
-      <image:caption>Official Channel Partner for Adani Solar, Polycab, and Secure Meters</image:caption>
-    </image:image>
-  </url>
+  <!-- Blog Categories -->
+  <url><loc>https://www.amritelectricals.com/category/solar-energy</loc></url>
+  <url><loc>https://www.amritelectricals.com/category/adani-solar</loc></url>
+  <url><loc>https://www.amritelectricals.com/category/solar-technology</loc></url>
 
-  <!-- 2. Privacy Policy Page -->
-  <url>
-    <loc>https://www.amritelectricals.com/privacy-policy</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+  <!-- Blog Posts -->
+  <url><loc>https://www.amritelectricals.com/how-solar-power-can-cut-your-electricity-bills-by-up-to-80-percent</loc></url>
+  <url><loc>https://www.amritelectricals.com/adani-solar-driving-indias-biggest-rooftop-energy-movement</loc></url>
+  <url><loc>https://www.amritelectricals.com/how-off-grid-on-grid-and-hybrid-solar-systems-work</loc></url>
+  <url><loc>https://www.amritelectricals.com/importance-of-citel-spd-and-chemical-earthing-in-solar-plants</loc></url>
 
-  <!-- 3. Terms of Service Page -->
-  <url>
-    <loc>https://www.amritelectricals.com/terms-of-service</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+  <!-- Products (32) -->
+  <url><loc>https://www.amritelectricals.com/product/acdb-outdoor-panels</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/adani-elan-shine-series</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/eternal-shine-series</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/pin-type-ct</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/ashmor-ring-type-ct</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/citel-3ph-surge-protector-device</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/citel-spd-dc-1000vdc</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/dc-distribution-box</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/dc-mcb-for-solar-application</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/digital-ammeter-and-voltmeters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/dtc-meter-box</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/electrical-lt-panel</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/electrical-panels</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/galvanized-iron-gi-acdb-ac-distribution-box</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/gsm-gprs-modem-for-secure-meters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/hpl-make-single-phase-5-30a-energy-meter</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/lt-control-panel</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/polycab-dcr-polycrstalline-modules</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/polycab-grid-tie-solar-inverters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/polycab-make-dc-cable-for-solar-application-red-black-colour</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/polycab-off-grid-solar-inverter</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/polycab-on-grid-solar-inverter</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-3-phase-net-and-gen-meter-10-60a</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-3ph-generation-meters-for-solar-roof-system</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-40-200amps-energy-meters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-digital-energy-meters-panel-mounted</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-dtc-meters-ltct-operated-0-5s-energy-meter-as-per-msedcl</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-make-1-ph-net-and-gen-meter</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/3-phase-ht-tod-class-0-5s-dlms-energy-meter-as-per-msedcl</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-make-prepaid-energy-meters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/secure-single-phase-net-meter</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/solar-kit</loc></url>
 
+  <!-- Service / Solution Detail Pages (6) -->
+  <url><loc>https://www.amritelectricals.com/product/solar-epc</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/solar-kits</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/inverters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/energy-meters</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/bos-protection</loc></url>
+  <url><loc>https://www.amritelectricals.com/product/engineering-support</loc></url>
 </urlset>
